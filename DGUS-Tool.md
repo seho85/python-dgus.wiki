@@ -1,0 +1,1 @@
+The DGUS Tool provided by DWIN is used to create the display application running on the DGUS display.
