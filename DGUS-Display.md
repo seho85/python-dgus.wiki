@@ -7,6 +7,5 @@ Basically there are two ways to flash the Display Application to the display:
 
 * [[using a MicroSD Card|Flash Display#MicroSD]]
 
-* using the DGUS Tool
+* [[using the DGUS Tool|Flash Display#dgus-tool]]
 
-<DGUS Tool>
