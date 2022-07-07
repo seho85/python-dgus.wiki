@@ -36,3 +36,12 @@ Open a command prompt and use the following command.
 **The command deletes everything on the MicroSD card.**
 
 <pre>format [MicroSD Disk Letter] /q /fs:fat32 /a:4096</pre>
+
+
+# DGUS Tool
+
+The display application can also be flashed using the DGUS Tool.
+
+In the DGUS Tool choose *downing* from the *tool* menu.
+
+![DGUS-Download-Tool](https://user-images.githubusercontent.com/5365829/177855490-e28e380d-c018-4eec-afcd-42bd7818a28d.png)
