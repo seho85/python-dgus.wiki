@@ -48,3 +48,7 @@ In the DGUS Tool choose *downing* from the *tool* menu.
 
 
 ![DGUS-Download-Tool](https://user-images.githubusercontent.com/5365829/177855490-e28e380d-c018-4eec-afcd-42bd7818a28d.png)
+
+![DGUS-Download-Tool](https://user-images.githubusercontent.com/5365829/177855725-25af73d9-0d92-4ce5-b467-4937aa419c89.png)
+![DGUS_Download_Tool](https://user-images.githubusercontent.com/5365829/177855822-2c5b5d2a-4fb5-48c1-8612-19362bdea219.png)
+
