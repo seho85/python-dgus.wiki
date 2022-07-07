@@ -44,4 +44,7 @@ The display application can also be flashed using the DGUS Tool.
 
 In the DGUS Tool choose *downing* from the *tool* menu.
 
+![DGUS-Download-Tool](https://user-images.githubusercontent.com/5365829/177855645-f3254c0b-cb93-4d97-af83-5e70fe59a275.png)
+
+
 ![DGUS-Download-Tool](https://user-images.githubusercontent.com/5365829/177855490-e28e380d-c018-4eec-afcd-42bd7818a28d.png)
