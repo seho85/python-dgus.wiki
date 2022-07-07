@@ -5,7 +5,7 @@ Because I only got the DGUS Display that was delivered with my Anycubic Vyper 3D
 
 Basically there are two ways to flash the Display Application to the display:
 
-* [[using a MicroSD Card|Flash Display - MicroSD]]
+* [[using a MicroSD Card|Flash Display (MicroSD)]]
 
 * using the DGUS Tool
 
