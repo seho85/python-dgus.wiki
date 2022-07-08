@@ -1,1 +1,17 @@
-Welcome to the python-dgus wiki!
+Main Goal of this wiki is to show the usage of the *python-dgus* library and to collect information about the usage of the DGUS display.
+
+How does the DGUS Display work
+------------------------------
+
+1)  The application running on the [[DGUS Display|DGUS Display]] is created using the [[DGUS Tool|DGUS Tool]]
+    1)  In the DGUS Tool Display Maks are created.
+    2)  The Masks may contain different controls.
+    3)  The controls may get a Memory Address assigned, were there data is stored. (e.G. Text for TextVariable, Numeric Value for DataVariable)
+
+2)  The created application is flashed to the display.
+
+3)  A controller (MCU/PC/EmbbdedMachine) is connected to the display over a serial interface.
+    1)  Over the serial interface the display can be controlled.
+        *  Display Masks changed
+        *  Data read and written to the Display RAM
+

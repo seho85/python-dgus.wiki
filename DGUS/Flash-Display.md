@@ -48,7 +48,7 @@ In the DGUS Tool choose *downing* from the *tool* menu.
 
 This will open up the following tool:
 
-![DGUS-Download-Tool](https://user-images.githubusercontent.com/5365829/177855645-f3254c0b-cb93-4d97-af83-5e70fe59a275.png)
+![DGUS-Download-Tool](../images/DGUS_Download_Tool.png)
 
 1) Add the files you want to download the appropriate sections in the too 
 2) Select the *serialport* for the USB-TTL and the correct *baudrate* (by default 115200)
