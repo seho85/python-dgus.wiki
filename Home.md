@@ -10,7 +10,7 @@ How does the DGUS Display work
 
 2)  The created application is [[flashed|Flash Display]] to the display. (See [[Flash Layout|FlashLayout]] for details about the organization of the internal flash.)
 
-3)  A controller (MCU/PC/EmbebbdedMachine) is connected to the display over a serial interface.
+3)  A controller (MCU/PC/Embedded Machine) is connected to the display over a serial interface.
     1)  Over the serial interface the display can be controlled.
         *  Display Masks can be change
         *  Data read and written to the Display RAM
