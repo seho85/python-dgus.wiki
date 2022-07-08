@@ -8,7 +8,7 @@ How does the DGUS Display work
     2)  The Masks may contain different [[controls|DGUS Controls]].
     3)  The controls may get a Memory Address assigned, were there data is stored. (e.G. Text for TextVariable, Numeric Value for DataVariable)
 
-2)  The created application is [[flashed|Flash Display]] to the display. (See [[Flash Layout|FlashLayout]] for details about the organization of the internal flash.
+2)  The created application is [[flashed|Flash Display]] to the display. (See [[Flash Layout|FlashLayout]] for details about the organization of the internal flash.)
 
 3)  A controller (MCU/PC/EmbebbdedMachine) is connected to the display over a serial interface.
     1)  Over the serial interface the display can be controlled.
