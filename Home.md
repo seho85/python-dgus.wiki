@@ -17,4 +17,6 @@ How does the DGUS Display work
         *  Display Masks can be change
         *  Data read and written to the Display RAM
 
+    See [[serial protocol||DGUS Serial Protocol]] for details about the protocol.
+
 
