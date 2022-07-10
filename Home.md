@@ -1,4 +1,4 @@
-Main Goal of this wiki is to show the usage of the *python-dgus* library and to collect information about the usage of the DGUS display.
+Main Goal of this wiki is to show the usage of the *python-dgus* library and **but also collect information about the general usage** of the DGUS display.
 
 How does the DGUS Display work
 ------------------------------
