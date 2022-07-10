@@ -1,0 +1,1 @@
+See the "Application Development Guide" Sektion 6 "Serial Communcation Protocol"
