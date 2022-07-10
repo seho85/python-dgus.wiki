@@ -6,7 +6,7 @@ According to the "Application Development Guide" the memory is organized in the 
 * divided into 28671 (0x6FFF) registers,
 * each two bytes long
 
-The memory can be accessed trough the [[controls|DGUS Controls]], or it can be accessed using the [[serial interface protocol||DGUS Protocol]]
+The memory can be accessed trough the [[controls|DGUS Controls]], or it can be accessed using the [[serial interface protocol|DGUS Protocol]]
 
 ### Example:
 
