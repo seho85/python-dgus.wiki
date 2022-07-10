@@ -1,1 +1,1 @@
-See the "Application Development Guide" Sektion 6 "Serial Communcation Protocol"
+See the "Application Development Guide" Section 6 "Serial Communcation Protocol"
